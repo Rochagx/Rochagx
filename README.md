@@ -20,7 +20,7 @@ Desenvolvedor web full stack em formação. Curso **Análise e Desenvolvimento d
   <img src="https://streak-stats.demolab.com?user=Rochagx&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
 </p>
 
-<sub>Os números contam só os repositórios públicos; projetos de clientes e o código do MemoriZe são privados (o MemoriZe tem uma [vitrine pública](https://github.com/Rochagx/MemoriZe)).</sub>
+<sub>Os números contam só os repositórios públicos; projetos de clientes e o código do MemoriZe são privados (o MemoriZe tem uma [vitrine pública](https://github.com/Rochagx/Memorizenem)).</sub>
 
 ---
 
@@ -53,7 +53,7 @@ Desenvolvedor web full stack em formação. Curso **Análise e Desenvolvimento d
 
 | Projeto | O que é | Stack | Links |
 | --- | --- | --- | --- |
-| **MemoriZe** | Plataforma de estudos para o ENEM: flashcards com repetição espaçada, simulados com nota TRI, correção de redação por IA e assistente de estudos | React, TypeScript, Supabase, IA | [Site](https://memorizenem.vercel.app) · [Vitrine](https://github.com/Rochagx/MemoriZe) |
+| **MemoriZe** | Plataforma de estudos para o ENEM: flashcards com repetição espaçada, simulados com nota TRI, correção de redação por IA e assistente de estudos | React, TypeScript, Supabase, IA | [Site](https://memorizenem.vercel.app) · [Vitrine](https://github.com/Rochagx/Memorizenem) |
 | **ReFood** | Conecta mercados e restaurantes a quem quer comprar alimentos excedentes mais baratos. Global Solution FIAP, em grupo | React, TypeScript, API Java | [Demo](https://refoodgs26.vercel.app) · [Código](https://github.com/Rochagx/ReFood_GS_2026-) |
 | **SoulUp** | Gamificação que transforma ações sustentáveis em pontos, ranking e recompensas. Challenge FIAP, equipe NextCode | React, TypeScript, Tailwind, API Java | [Demo](https://challenge-soul-up-2-semestre.vercel.app) · [Código](https://github.com/Rochagx/Challenge_SoulUp_2Semestre) |
 | **DAEA** | Sistema contra enchentes que acelera a evaporação da água acumulada. Site do projeto de TCC | React, TypeScript, Tailwind | [Site](https://daea-tcc.vercel.app) · [Código](https://github.com/Rochagx/DAEA_TCC) |
