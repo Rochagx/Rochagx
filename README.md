@@ -12,12 +12,12 @@ Desenvolvedor web full stack em formação. Curso **Análise e Desenvolvimento d
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rochagx&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub de Rochagx"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rochagx&layout=compact&langs_count=8&exclude_repo=Fisica_Quantica,genotech-frontend&hide=roff,g-code,nix,scss,plpgsql,dockerfile,procfile&size_weight=0.5&count_weight=0.5&theme=github_dark&hide_border=true" alt="Linguagens mais usadas"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rochagx&show_icons=true&cache_seconds=21600&theme=github_dark&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub de Rochagx"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rochagx&cache_seconds=21600&layout=compact&langs_count=8&exclude_repo=Fisica_Quantica,genotech-frontend&hide=roff,g-code,nix,scss,plpgsql,dockerfile,procfile&size_weight=0.5&count_weight=0.5&theme=github_dark&hide_border=true" alt="Linguagens mais usadas"/>
 </p>
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=Rochagx&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+  <img src="https://streak-stats.demolab.com?user=Rochagx&v=2&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
 </p>
 
 <sub>Os números contam só os repositórios públicos; projetos de clientes e o código do MemoriZe são privados (o MemoriZe tem uma [vitrine pública](https://github.com/Rochagx/Memorizenem)).</sub>
